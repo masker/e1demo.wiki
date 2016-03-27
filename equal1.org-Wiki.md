@@ -1,4 +1,4 @@
-This is the first page of the e1demo Wiki
+This is the first page of the equal1.org Wiki
 
 - Wave equations
 - Transfer Matricies
