@@ -2,7 +2,7 @@ This is the first page of the e1demo Wiki
 
 - Wave equations
 - Transfer Matrixes
-- Q*** computing
+- Q computing
 
 Please add to it as needed
 Instructions for editing:
