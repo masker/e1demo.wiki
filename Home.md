@@ -3,7 +3,7 @@ equal1.org Wiki
 
 This is the first page of the equal1.org Wiki
 
-- [wfunc](wave-function)
+- [Wave Function](wave-function)
 - Transfer Matricies
 - Q computing
 
