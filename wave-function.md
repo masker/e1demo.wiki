@@ -14,5 +14,9 @@ A wave function in quantum mechanics is a mathematical object that represents a 
 ![svg](https://github.com/masker/e1demo/blob/master/images/quantum_fourier_transform2.svg)
 --------------
 
+** static gif
+![static gif](https://github.com/masker/e1demo/blob/master/images/stm.gif)
+---------------
+
 **GIF animated
 ![animation gif](https://github.com/masker/e1demo/blob/master/images/File-QuantumHarmonicOscillatorAnimation.gif)
