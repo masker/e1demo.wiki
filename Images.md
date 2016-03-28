@@ -1,12 +1,3 @@
-Images
-
-
-
-======
-
-------
-Images
-------
 Here are some trial images each using a different format to see how they get displayed inside a github wiki.
 
 **JPG**
