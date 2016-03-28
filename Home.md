@@ -14,3 +14,9 @@ Instructions for editing:
 1)  In a web browser go to www.equal1.com  
 2)  From the main menu select  Sign in->equal1.org Wiki or  Sign in->equal1.com Wiki  
 3)  Sign in using your equal1 Github username and password
+
+------
+Images
+------
+
+[Wave Function](Images)
