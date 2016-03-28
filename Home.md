@@ -9,8 +9,7 @@ This is a demo the of an equal1.org Wiki
 - Quantum computing
 - [Images](Images)
 
-Add to it as needed
-.  
+Add to it as needed  
 .  
 .  
 ***
