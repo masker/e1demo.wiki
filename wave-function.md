@@ -3,3 +3,9 @@ A wave function in quantum mechanics is a mathematical object that represents a 
 
 ------
 
+
+a code snippet:  
+
+`a = 3+2`
+
+----
