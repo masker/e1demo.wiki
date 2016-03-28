@@ -19,4 +19,4 @@ Instructions for editing:
 Images
 ------
 
-[Wave Function](Images)
+[Images](Images)
