@@ -4,12 +4,12 @@ A wave function in quantum mechanics is a mathematical object that represents a 
 ------
 
 
-
+======
 
 ------
 Images
 ------
-Here are some trial images of different format to see how they get displayed inside a github wiki.
+Here are some trial images each using a different format to see how they get displayed inside a github wiki.
 
 **JPG
 ![jpg](https://github.com/masker/e1demo/blob/master/images/spin_light_coupling_06.jpg)
