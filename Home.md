@@ -1,4 +1,4 @@
-![logo](https://github.com/masker/e1demo/blob/master/images/equal_one_logo_100.png) equal1.org Wiki
+![logo](https://github.com/masker/e1demo/blob/master/images/equal_one_logo_32.png) equal1.org Wiki
 ---------------
 
 This is the first page of the equal1.org Wiki
