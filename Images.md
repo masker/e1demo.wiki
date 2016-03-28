@@ -8,11 +8,11 @@ Here are some trial images each using a different format to see how they get dis
 ![png](https://github.com/masker/e1demo/blob/master/images/cryotel_cube.png)
 --------------
 
-** static gif **
+**Static GIF**
 ![static gif](https://github.com/masker/e1demo/blob/master/images/stm.gif)
 ---------------
 
-**GIF animated**
+**Animated GIF**
 ![animation gif](https://github.com/masker/e1demo/blob/master/images/File-QuantumHarmonicOscillatorAnimation.gif)
 
 --------------
