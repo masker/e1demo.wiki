@@ -10,7 +10,7 @@ This is a demo the of an equal1.org Wiki
 
 Add to it as needed
 
-Instructions for editing:
+Instructions for editing the Wiki:
 -------------------------
 
 1)  In a web browser go to www.equal1.com  
