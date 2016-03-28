@@ -7,13 +7,17 @@ This is the first page of the equal1.org demo Wiki
 - Transfer Matricies
 - Q computing
 
-Please add to it as needed
+Add to it as needed
+
 Instructions for editing:
 -------------------------
 
 1)  In a web browser go to www.equal1.com  
-2)  From the main menu select  Sign in->equal1.org Wiki or  Sign in->equal1.com Wiki  
+2)  From the main menu select  Sign in->equal1.org Wiki (demo)  
 3)  Sign in using your equal1 Github username and password
+4)  Click on the Wiki tab towards the top of the page
+5)  On the right side of the page click on 'Edit' to edit, click on 'New Page' for a new page
+6)  You can add .gif, .png, and .jpg images. You can add links to other pages, in and outside github wiki 
 
 ------
 Images
