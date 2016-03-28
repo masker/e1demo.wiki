@@ -1,5 +1,5 @@
 ***
-# ![logo](https://github.com/masker/e1demo/blob/master/images/equal_one_logo_32.png) equal1.org Wiki #
+### ![logo](https://github.com/masker/e1demo/blob/master/images/equal_one_logo_32.png) equal1.org Wiki ###
 ***
 
 This is a demo the of an equal1.org Wiki
@@ -12,9 +12,8 @@ This is a demo the of an equal1.org Wiki
 Add to it as needed
 
 ***
-
-Instructions for editing the Wiki:
----
+### Instructions for editing the Wiki:
+***
 
 1.  In a web browser go to www.equal1.com  
 2.  From the main menu select  Sign in->equal1.org Wiki (demo)  
